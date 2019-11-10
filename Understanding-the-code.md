@@ -1,0 +1,1 @@
+An overview of the script would go here in order to let potential contributors understand the script. Should be particularly good for beginners
